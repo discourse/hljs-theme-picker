@@ -5,3 +5,8 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Med den här temakomponenten kan du ändra färgerna för syntaxmarkering i kodblock
+    settings:
+      hljs_theme: "Välj vilket tema kodblocken ska använda. Besök <a target='_blank' href='https://highlightjs.org/demo/'>demonstrationssidan för hljs</a> om du vill förhandsgranska temana"
+      hljs_dark_match: "Läs in den mörka färgvarianten om den finns"
